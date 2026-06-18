@@ -1,2 +1,2 @@
-# Doc-sorter-app
+# doc-sorter-app
 Application de tri de documents administratifs avec IA
